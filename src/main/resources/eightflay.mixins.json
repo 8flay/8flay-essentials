@@ -1,0 +1,5 @@
+{
+  "required": true, "package": "dev.eightflay.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["PlayerDropMixin", "ContainerDropMixin", "CreativeDropMixin", "LockIconMixin", "ItemEntityMixin", "HandMixin", "TotemMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
